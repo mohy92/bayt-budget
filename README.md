@@ -3,7 +3,8 @@
 تطبيق هاتف أندرويد باللغة العربية (واجهة RTL) لإدارة المصاريف المنزلية بسهولة، يعمل بالكامل **بدون إنترنت** ويحفظ جميع بياناتك محلياً على هاتفك فقط.
 
 ## تحميل التطبيق (APK)
-يمكنك تحميل أحدث إصدار مباشرة من صفحة **[الإصدارات (Releases)](https://github.com/mohy92/bayt-budget/releases/latest)**.
+- **[اضغط هنا للتحميل المباشر (bayt-budget-v1.0.0.apk — 51.2 MB)](https://raw.githubusercontent.com/mohy92/bayt-budget/main/downloads/bayt-budget-v1.0.0.apk)**
+- صفحة الملف على GitHub: [downloads/bayt-budget-v1.0.0.apk](https://github.com/mohy92/bayt-budget/blob/main/downloads/bayt-budget-v1.0.0.apk)
 
 ## أبرز المميزات
 - لوحة رئيسية تعرض إجمالي الدخل والمصاريف والمتبقي الشهري وشريط متابعة الميزانية.
